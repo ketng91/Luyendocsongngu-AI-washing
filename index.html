@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 26px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Luyendocsongngu/#">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    LUYỆN ĐỌC DỊCH - AI washing
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">"AI washing"—the practice of exaggerating artificial intelligence capabilities to appear more innovative—is creating a serious credibility crisis.</div>
+  <div class="vi">(“AI washing” — hành vi phóng đại khả năng của trí tuệ nhân tạo nhằm tạo vẻ ngoài đổi mới hơn — đang gây ra một cuộc khủng hoảng nghiêm trọng về độ tin cậy.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Much like its predecessor, greenwashing, this trend threatens to erode trust and stifle genuine progress.</div>
+  <div class="vi">(Giống như “greenwashing” trước đây, xu hướng này đe dọa làm xói mòn lòng tin và kìm hãm sự tiến bộ thực sự.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">But this is not simply a marketing issue.</div>
+  <div class="vi">(Tuy nhiên, đây không chỉ đơn thuần là một vấn đề tiếp thị.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">It is a reflection of a flawed organizational culture, one that often starts at the very top and is driven by a fundamental disconnect between leadership and technology.</div>
+  <div class="vi">(Nó phản ánh một văn hóa tổ chức đầy khiếm khuyết, thường bắt nguồn từ cấp lãnh đạo cao nhất và bị chi phối bởi sự thiếu kết nối căn bản giữa lãnh đạo và công nghệ.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The problem is often rooted in a lack of technical literacy among senior executives.</div>
+  <div class="vi">(Vấn đề này thường bắt nguồn từ sự thiếu hiểu biết về công nghệ của các lãnh đạo cấp cao.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">When leaders cannot critically evaluate AI's true capabilities and limitations, they become susceptible to internal hype and external market pressures.</div>
+  <div class="vi">(Khi các nhà lãnh đạo không thể đánh giá một cách phản biện về khả năng và giới hạn thực sự của AI, họ dễ bị tác động bởi sự thổi phồng nội bộ và áp lực từ thị trường bên ngoài.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This knowledge gap fosters an environment where unsubstantiated claims go unchecked, driven by a corporate culture that prizes the appearance of "perpetual innovation" and is gripped by a fear of missing out (FOMO).</div>
+  <div class="vi">(Khoảng trống kiến thức này tạo ra một môi trường nơi những tuyên bố thiếu căn cứ không bị kiểm soát, bị thúc đẩy bởi văn hóa doanh nghiệp đề cao vẻ ngoài của “đổi mới không ngừng” và bị chi phối bởi nỗi sợ bị bỏ lỡ cơ hội (FOMO).)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The focus shifts to short-term stock performance and market buzz, incentivizing the use of "AI" as a label rather than a deeply integrated, value-creating tool.</div>
+  <div class="vi">(Sự tập trung chuyển sang hiệu suất cổ phiếu ngắn hạn và sự chú ý của thị trường, từ đó khuyến khích việc sử dụng “AI” như một nhãn mác thay vì một công cụ được tích hợp sâu và tạo ra giá trị thực sự.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Countering this requires a deliberate and profound cultural shift, moving away from hype and toward integrity.</div>
+  <div class="vi">(Để đối phó với điều này cần có một sự thay đổi văn hóa có chủ đích và sâu sắc, chuyển từ sự cường điệu sang tính trung thực.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Organizations must instill a culture of rigorous transparency and accountability, where all technological claims are substantiated through internal audits before being publicized.</div>
+  <div class="vi">(Các tổ chức phải xây dựng một văn hóa minh bạch và trách nhiệm nghiêm ngặt, trong đó mọi tuyên bố về công nghệ đều được xác minh thông qua kiểm toán nội bộ trước khi công bố.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This involves creating an environment of healthy skepticism, where employees are empowered to ask hard questions and challenge unsubstantiated assertions.</div>
+  <div class="vi">(Điều này đòi hỏi tạo ra một môi trường hoài nghi lành mạnh, nơi nhân viên được trao quyền để đặt ra những câu hỏi khó và chất vấn các khẳng định thiếu căn cứ.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Success must be redefined, shifting focus from short-term market reactions to long-term value creation, measured by tangible improvements in efficiency and real return on investment.</div>
+  <div class="vi">(Thành công cần được định nghĩa lại, chuyển trọng tâm từ phản ứng ngắn hạn của thị trường sang việc tạo ra giá trị dài hạn, được đo lường bằng những cải thiện cụ thể về hiệu quả và lợi nhuận đầu tư thực tế.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The responsibility for championing this change falls squarely on the CEOs, who must serve as the organization's ethical gatekeeper.</div>
+  <div class="vi">(Trách nhiệm thúc đẩy sự thay đổi này hoàn toàn thuộc về các CEO, những người phải đóng vai trò là “người gác cổng đạo đức” của tổ chức.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">In essence, their primary function is to separate operational reality from marketing hype.</div>
+  <div class="vi">(Về bản chất, chức năng chính của họ là phân biệt thực tế vận hành với sự thổi phồng tiếp thị.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">True leadership demands rejecting the allure of inflated claims in favor of an honest, evidence-based approach to technology.</div>
+  <div class="vi">(Sự lãnh đạo thực sự đòi hỏi phải từ chối sức hấp dẫn của những tuyên bố phóng đại để hướng tới cách tiếp cận công nghệ trung thực và dựa trên bằng chứng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The companies that will thrive in the AI era will not be those who shout the loudest, but those who build sustainable value through authentic innovation.</div>
+  <div class="vi">(Những công ty thành công trong kỷ nguyên AI sẽ không phải là những công ty lớn tiếng nhất, mà là những công ty xây dựng giá trị bền vững thông qua đổi mới chân thực.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">In the end, the real rewards of AI and the enduring trust of customers and investors will belong to the organizations that choose substance over spectacle.</div>
+  <div class="vi">(Cuối cùng, những lợi ích thực sự của AI cùng sự tin tưởng lâu dài từ khách hàng và nhà đầu tư sẽ thuộc về những tổ chức lựa chọn giá trị thực chất thay vì vẻ hào nhoáng bên ngoài.)</div>
+</div>
+
+</div>
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = 0.9;
+  speechSynthesis.speak(utter);
+}
+
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let interval;
+
+function autoPlay() {
+  const pairs = document.querySelectorAll('.pair');
+  index = 0;
+
+  speechSynthesis.cancel();
+
+  interval = setInterval(() => {
+    if (index >= pairs.length) {
+      clearInterval(interval);
+      return;
+    }
+
+    const text = pairs[index].querySelector('.en').innerText;
+    speak(text);
+
+    index++;
+  }, 3500);
+}
+
+function stopAuto() {
+  clearInterval(interval);
+  speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
